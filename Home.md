@@ -1,4 +1,4 @@
-航胥——北航教务助手后端（Django框架）
+航胥——北航教务助手后端（Django框架）Wiki
 
 ## 目录
 - [编译运行指导](https://github.com/SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend/wiki/%E7%BC%96%E8%AF%91%E8%BF%90%E8%A1%8C%E6%8C%87%E5%AF%BC%E6%96%87%E6%A1%A3)
