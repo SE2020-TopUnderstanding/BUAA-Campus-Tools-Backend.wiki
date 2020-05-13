@@ -5,5 +5,5 @@
 - [更新日志](https://github.com/SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend/wiki/%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 - [后端接口规格说明](https://github.com/SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend/wiki/%E5%90%8E%E7%AB%AF%E6%8E%A5%E5%8F%A3%E8%A7%84%E6%A0%BC%E8%AF%B4%E6%98%8E)
 - [爬虫接口规格说明](https://github.com/SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend/wiki/%E7%88%AC%E8%99%AB%E6%8E%A5%E5%8F%A3%E8%A7%84%E6%A0%BC%E8%AF%B4%E6%98%8E)
-- [错误处理说明](https://github.com/SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend/wiki/%E9%94%99%E8%AF%AF%E4%BF%A1%E6%81%AF%E8%AF%B4%E6%98%8E)
+- [错误处理说明](https://github.com/SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend/wiki/%E9%94%99%E8%AF%AF%E5%A4%84%E7%90%86%E8%AF%B4%E6%98%8E)
 - [数据安全性说明](https://github.com/SE2020-TopUnderstanding/BUAA-Campus-Tools-Backend/wiki/%E6%95%B0%E6%8D%AE%E5%AE%89%E5%85%A8%E6%80%A7%E8%AF%B4%E6%98%8E)
